@@ -30,5 +30,9 @@ Unlike `translations.csv`, the files below are our own work and ARE committed:
   translations, unverified — corrections welcome.** The HomeVent Italiano
   values 7+8 of `50-0-39652` are copied from workbook row 22704 (missing on
   row 22795).
+  Heating-circuit values 5+6 and DHW values 3+4 come from the official Hoval
+  datapoint list.
+  For `50-0-39652` this file intentionally carries only values 7 and 8: take the
+  full set 0-8 from the workbook's `Text 0`-`Text 8` columns.
   Exception: the `60-254-34` rows come from our own measurements
   (`community_additions/WEZ/heat_generator_status_codes.csv`), not from HoxPi.
