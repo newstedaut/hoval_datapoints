@@ -98,6 +98,24 @@ added instead of one growing flat folder.
 - **`community_additions/HC/undocumented_fg1.csv`** — heating-circuit datapoints that
   answer a GET but are absent from Hoval's list. Only `1-0-7014` is confirmed; the rest
   are marked UNVERIFIED on purpose.
+- **`community_additions/HC/status_word_labels.csv`** — the numeric heating-circuit
+  (`fg=1`, dp 2051, `fn=0-4`) and DHW (`fg=2`, dp 2052, `fn=0-4`) status words,
+  which Hoval types as plain `U8` but the `esp_canbus` presets expose as labelled
+  text sensors (HoxPi map, MIT). Same keys feed the HK and FW presets. Value
+  labels (de/en/fr/it) live in `translations/status_word_labels.csv`;
+  **fr/it are new community translations, unverified — corrections welcome.**
+- **`community_additions/WEZ/status_word_labels.csv`** — same treatment for the
+  heat-pump operating status (`60-254-34`), smart-grid status (`0-0-21090`), UKA
+  cooling-valve status (`3-0-22024`) and the two smart-grid select registers
+  (`0-0-38012`/`38013`). Labels in `translations/status_word_labels.csv`.
+  For `60-254-34` only the measured values 0 and 8 are labelled (it is not a mode
+  indicator, and it can go silent after a mains power cycle).
+- **`community_additions/HV/ventilation_status_labels.csv`** — the HomeVent
+  status (`50-0-39652`): the Italiano sheet lists values 7 and 8 only on the
+  first HV unit row (22704), not on the row the HV preset uses (22795). Labels
+  in `translations/status_word_labels.csv`. (Companion to the already-committed
+  `HV/ventilation_control_extras.csv`, which carries the write-only party-mode
+  and acknowledge enums.)
 
 Contributions of further undocumented datapoints (with the fg/fn/dp, a decode, and how
 it was verified) are very welcome — open a PR or an issue. New device/subsystem →

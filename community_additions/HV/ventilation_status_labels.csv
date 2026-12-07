@@ -1,0 +1,2 @@
+fg,fn,dp,name_de,name_en,type,decimal,unit,note,availability
+50,0,39652,Status Lueftungsregelung,Status vent. regulation,U8,0,,U8 status exposed as text_sensor using the workbook Text 0-8 labels; Italiano values 7+8 are missing on row 22795 and filled from row 22704 (hardcoded in esp_canbus as _HV_TEXT_ADDITIONS); value labels in translations/status_word_labels.csv,always
