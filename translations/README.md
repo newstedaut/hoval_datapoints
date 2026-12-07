@@ -32,6 +32,8 @@ Unlike `translations.csv`, the files below are our own work and ARE committed:
   row 22795).
   Heating-circuit values 5+6 and DHW values 3+4 come from the official Hoval
   datapoint list.
+  So do heating-circuit values 15-19 and DHW value 7, which have not been observed
+  on a unit.
   For `50-0-39652` this file intentionally carries only values 7 and 8: take the
   full set 0-8 from the workbook's `Text 0`-`Text 8` columns.
   Exception: the `60-254-34` rows come from our own measurements
