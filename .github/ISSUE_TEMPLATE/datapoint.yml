@@ -1,0 +1,36 @@
+name: Datapoint finding
+description: A new datapoint, a missing label, or a wrong entry
+labels: [datapoint]
+body:
+  - type: input
+    id: key
+    attributes:
+      label: fg-fn-dp
+      placeholder: "1-0-2051"
+    validations:
+      required: true
+  - type: input
+    id: values
+    attributes:
+      label: Value(s) or column concerned
+      placeholder: "27"
+  - type: dropdown
+    id: source
+    attributes:
+      label: Source
+      options: [measured, official, inferred, unverified]
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Numbers, not adjectives. Samples, period, unit model, method (candump, panel, logger).
+      placeholder: "value 27 seen 1236 times, 2026-07-30..2026-12-12, UltraSource B comfort C17, 5-min CAN GET log"
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      placeholder: "add label: 27 = ... (official list text) / correct type S16 -> U16"
