@@ -122,6 +122,11 @@ Full protocol write-up: [esp_canbus discussion #50](https://github.com/nliaudat/
 - Found an error in an existing entry? PRs welcome, same rule: say how you verified it.
 - Please don't attach Hoval's own spreadsheet or copy its text verbatim into an issue/PR —
   link to the public download instead.
+- Run `python3 tools/validate.py` before pushing; CI runs the same check on every PR.
+  Measured values go into `evidence/observed_values.csv`.
+- Review comments follow a short fixed format, see [CONTRIBUTING.md](CONTRIBUTING.md).
+  Several contributors work with AI coding assistants; the format keeps reviews short and unambiguous
+  for humans and assistants alike.
 
 ## Credits
 
